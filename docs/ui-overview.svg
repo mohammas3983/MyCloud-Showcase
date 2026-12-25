@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420">
+  <rect width="1100" height="420" rx="16" fill="#060d1b" stroke="#1e3a5f" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1100" height="48" rx="16" fill="#0d1f3c"/>
+  <circle cx="28" cy="24" r="6" fill="#f59e0b"/>
+  <circle cx="48" cy="24" r="6" fill="#34d399"/>
+  <circle cx="68" cy="24" r="6" fill="#38bdf8"/>
+  <text x="95" y="29" fill="#e2e8f0" font-family="Consolas, monospace" font-size="14" font-weight="700">MyCloud Platform — Functional Modules Overview</text>
+  <g transform="translate(40, 95)">
+    <rect width="320" height="285" rx="14" fill="#0d1f3c" stroke="#38bdf8" stroke-width="1.6"/>
+    <rect width="320" height="44" rx="14" fill="#0a192f"/>
+    <text x="20" y="28" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Course &amp; Media Core</text>
+    <rect x="20" y="58" width="140" height="24" rx="12" fill="#0f2f3f" stroke="#38bdf8" stroke-width="1"/>
+    <text x="90" y="74" text-anchor="middle" fill="#38bdf8" font-family="Consolas, monospace" font-size="11" font-weight="700">DJANGO + DRF</text>
+    <text x="20" y="110" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Course catalog &amp; enrollments</text>
+    <text x="20" y="138" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Video/subtitle media pipeline</text>
+    <text x="20" y="166" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Email verification &amp; tokens</text>
+    <text x="20" y="194" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Admin &amp; backup management</text>
+  </g>
+  <g transform="translate(385, 95)">
+    <rect width="320" height="285" rx="14" fill="#0d1f3c" stroke="#34d399" stroke-width="1.6"/>
+    <rect width="320" height="44" rx="14" fill="#0a192f"/>
+    <text x="20" y="28" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Workers &amp; Automation</text>
+    <rect x="20" y="58" width="140" height="24" rx="12" fill="#0f2f3f" stroke="#34d399" stroke-width="1"/>
+    <text x="90" y="74" text-anchor="middle" fill="#34d399" font-family="Consolas, monospace" font-size="11" font-weight="700">DOCKER WORKERS</text>
+    <text x="20" y="110" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Scheduled DB/media backups</text>
+    <text x="20" y="138" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Headless browser worker</text>
+    <text x="20" y="166" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Stage 2.2-2.5 rollout scripts</text>
+    <text x="20" y="194" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Persistent volume isolation</text>
+  </g>
+  <g transform="translate(730, 95)">
+    <rect width="320" height="285" rx="14" fill="#0d1f3c" stroke="#a78bfa" stroke-width="1.6"/>
+    <rect width="320" height="44" rx="14" fill="#0a192f"/>
+    <text x="20" y="28" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Security &amp; Edge</text>
+    <rect x="20" y="58" width="140" height="24" rx="12" fill="#0f2f3f" stroke="#a78bfa" stroke-width="1"/>
+    <text x="90" y="74" text-anchor="middle" fill="#a78bfa" font-family="Consolas, monospace" font-size="11" font-weight="700">NGINX + TLS</text>
+    <text x="20" y="110" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• HSTS preload &amp; HTTPS flags</text>
+    <text x="20" y="138" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• CSRF &amp; CORS origin guards</text>
+    <text x="20" y="166" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Redacted .env.production</text>
+    <text x="20" y="194" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5">• Zero secrets in showcase</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+# Build & IDE artifacts
+build/
+dist/
+out/
+Debug/
+Release/
+x64/
+x86/
+.vs/
+.vscode/
+.idea/
+*.user
+*.pro.user
+*.autosave
+*.workspace
+
+# Embedded / Keil / STM32 / Proteus
+Listings/
+Objects/
+RTE/
+*.uvoptx
+*.uvguix.*
+*.axf
+*.elf
+*.bin
+*.hex
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.sct
+*.bak
+Project Backups/
+*.pdsprj.*.workspace
+
+# Altium Designer
+History/
+__Previews/
+Project Logs for */
+*.PrjPcbStructure
+*.PcbDoc.htm
+*.SchDoc.htm
+
+# Python / Node / Archives / Secrets
+__pycache__/
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.log
